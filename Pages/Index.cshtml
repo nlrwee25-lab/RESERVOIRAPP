@@ -1,0 +1,36 @@
+﻿@page
+@model IndexModel
+@{
+    ViewData["Title"] = "Twisted Layered Reservoir";
+}
+
+<h2>Twisted Layered Reservoir Calculator</h2>
+
+<form method="post">
+    <label>Radius:</label><br />
+    <input type="number" step="any" name="Radius" required /><br />
+
+    <label>Height:</label><br />
+    <input type="number" step="any" name="Height" required /><br />
+
+    <label>Twist Factor (0 - 1):</label><br />
+    <input type="number" step="any" name="Twist" required /><br /><br />
+
+    <button type="submit">Add Layer</button>
+</form>
+
+<hr />
+
+<form method="post" asp-page-handler="Calculate">
+    <button type="submit">Calculate Total Volume</button>
+</form>
+
+<h3>Layers:</h3>
+<ul>
+@foreach (var layer in IndexModel.Layers)
+{
+    <li>R=@layer.Radius, H=@layer.Height, T=@layer.Twist</li>
+}
+</ul>
+
+<h3>Total Volume: @Model.TotalVolume</h3>
