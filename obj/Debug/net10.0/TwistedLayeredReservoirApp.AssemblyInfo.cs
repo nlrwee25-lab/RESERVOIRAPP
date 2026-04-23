@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("TwistedLayeredReservoirApp")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+f99dd204fbb6b2cb30539be6d904642757ea9593")]
 [assembly: System.Reflection.AssemblyProductAttribute("TwistedLayeredReservoirApp")]
 [assembly: System.Reflection.AssemblyTitleAttribute("TwistedLayeredReservoirApp")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
